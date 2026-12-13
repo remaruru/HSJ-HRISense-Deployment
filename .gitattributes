@@ -18,3 +18,6 @@
 apps/api/prisma/migrations/**/migration.sql -filter -diff -merge text
 apps/web/src/assets/*.png -filter -diff -merge -text
 apps/web/public/**/*.png -filter -diff -merge -text
+# The README's screenshots are small WebP files: keep them in Git itself so GitHub shows
+# them without spending Git LFS bandwidth on every page view.
+docs/readme/*.webp -filter -diff -merge -text
